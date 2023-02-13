@@ -2,5 +2,4 @@
 Link fo this graph: https://drive.google.com/file/d/1w3VvrEYLZo3aFvzC7UXo83uCwJh4ZYe-/view?usp=sharing
 
 
-***
-Storyboard Sequences
+### Class: Storyboard Sequences# ###
