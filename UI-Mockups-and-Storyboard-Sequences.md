@@ -1,4 +1,4 @@
-## UI
+## UI Mockups
 ![Login](https://user-images.githubusercontent.com/52686216/218577767-10dc56f8-aede-4e86-bf36-ee1e7a3d23b2.png)
 Link fo this graph: https://drive.google.com/file/d/1obHbm8qiwDAuJm7BiqUn6L2EYgVbSxDb/view?usp=sharing
 
