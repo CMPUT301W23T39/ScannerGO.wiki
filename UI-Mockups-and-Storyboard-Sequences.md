@@ -5,7 +5,7 @@ Link fo this graph: https://drive.google.com/file/d/1obHbm8qiwDAuJm7BiqUn6L2EYgV
 ## Storyboard Sequences:
 ## Login
 Login Screen: user will be able to login their account by username and password or sign up a account. Also if user don't want use thoes, user will be able to login by their unique device id.
-[111.pdf](https://github.com/CMPUT301W23T39/ScannerGO/files/10952337/111.pdf)
+![Page1](https://user-images.githubusercontent.com/122427329/224579799-8b520a4b-2f57-4063-a5b1-fb5abfc23dc9.png)
 
 
 
