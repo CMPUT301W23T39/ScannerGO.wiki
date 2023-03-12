@@ -26,3 +26,5 @@ Rank: After tapping the rank button, there will be two buttons that allow the us
 
 ## Map
 Map: After tapping the map button, it will show the QR code around the current user and the user could also scroll the screen to see the QR code in a different place.
+<img width="443" alt="屏幕截图 2023-03-12 144956" src="https://user-images.githubusercontent.com/114129490/224572881-47ee4e56-4b17-4163-bce9-d98aeea180d8.png">
+
