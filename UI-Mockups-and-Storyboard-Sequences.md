@@ -1,6 +1,5 @@
 ## UI Mockups
-![Login](https://user-images.githubusercontent.com/52686216/218577767-10dc56f8-aede-4e86-bf36-ee1e7a3d23b2.png)
-Link fo this graph: https://drive.google.com/file/d/1obHbm8qiwDAuJm7BiqUn6L2EYgVbSxDb/view?usp=sharing
+![UI_MOCK_UP](https://user-images.githubusercontent.com/97567521/224818090-238c3e8f-fd38-49d6-960e-b779edae4ddf.png)
 
 ## Storyboard Sequences:
 ## Login
@@ -29,6 +28,9 @@ Rank: Player click "Rank" button in the main activity. The player will be able t
 ## Map
 Map: After tapping the map button, it will show the QR code around the current user and the user could also scroll the screen to see the QR code in a different place.
 <img width="536" alt="屏幕截图 2023-03-12 150535" src="https://user-images.githubusercontent.com/114129490/224573711-e2c0ad90-fd3c-43f2-aaac-0e3b693df5dc.png">
+
+
+
 
 
 
