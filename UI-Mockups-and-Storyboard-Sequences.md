@@ -23,10 +23,24 @@ Scan: the user will be able to scan the QR code, once the QR code has been scann
 My Account: After tapping the My Account button, the user will be able to check their profile and edit it or check the recode of the scanned QR code. In the record of the QR code screen, it will also show the total number of scanned QR codes, the sum of the QR code point, highest and lowest points of the QR code. To delete the QR code just tap one of them to go to the review page and there will be a delete button.
 
 ## Rank
+![RANK_STORYBOARD](https://user-images.githubusercontent.com/97567521/224606591-53fe038f-b9d3-49e5-ba2a-79668ca9ce45.png)
+
+
 Rank: After tapping the rank button, there will be two buttons that allow the user to see the rank order by the sum of the QR code point or the rank order by the point of the unique QR code. Also, the user will be able to refresh the screen and search for a certain player’s rank.
 
 ## Map
 Map: After tapping the map button, it will show the QR code around the current user and the user could also scroll the screen to see the QR code in a different place.
 <img width="536" alt="屏幕截图 2023-03-12 150535" src="https://user-images.githubusercontent.com/114129490/224573711-e2c0ad90-fd3c-43f2-aaac-0e3b693df5dc.png">
+
+
+
+
+
+
+
+
+
+
+
 
 
