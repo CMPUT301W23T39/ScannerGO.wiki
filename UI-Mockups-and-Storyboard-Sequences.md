@@ -24,7 +24,7 @@ My Account: After tapping the My Account button, the user will be able to check 
 
 ## Rank
 ![RANK_STORYBOARD](https://user-images.githubusercontent.com/97567521/224606591-53fe038f-b9d3-49e5-ba2a-79668ca9ce45.png)
-Rank: The player will be able to see the player rank list with other personal information . Player click on the "FIRSEBASE LIST" button to see the QRcode list and the highest ,lowest score .
+Rank: Player click "Rank" button in the main activity. The player will be able to see the player rank list with other personal information . Player click on the "FIRSEBASE LIST" button to see the QRcode list and the highest ,lowest score .
 
 ## Map
 Map: After tapping the map button, it will show the QR code around the current user and the user could also scroll the screen to see the QR code in a different place.
