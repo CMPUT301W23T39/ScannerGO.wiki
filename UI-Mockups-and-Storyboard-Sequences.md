@@ -28,7 +28,10 @@ Rank: Player click "Rank" button in the main activity. The player will be able t
 
 ## Map
 Map: After tapping the map button, it will show the QR code around the current user and the user could also scroll the screen to see the QR code in a different place.
-<img width="536" alt="屏幕截图 2023-03-12 150535" src="https://user-images.githubusercontent.com/114129490/224573711-e2c0ad90-fd3c-43f2-aaac-0e3b693df5dc.png">
+<img width="767" alt="image" src="https://user-images.githubusercontent.com/114129490/229368036-1becd24b-a480-4098-8c97-14830593a39f.png">
+<img width="481" alt="image" src="https://user-images.githubusercontent.com/114129490/229368041-33cf9924-a8f3-41d8-8e32-b0958cbb889e.png">
+<img width="635" alt="image" src="https://user-images.githubusercontent.com/114129490/229368049-4eb2b124-98b8-478f-9de9-e2e7ff0dd251.png">
+
 
 
 
