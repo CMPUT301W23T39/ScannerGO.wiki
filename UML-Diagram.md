@@ -1,1 +1,1 @@
-![UMLDIAGRAM](https://user-images.githubusercontent.com/97567521/224604706-a81104f1-54b9-4505-8fb8-13214c36ed08.png)
+[new.pdf](https://github.com/CMPUT301W23T39/ScannerGO/files/11166425/new.pdf)
