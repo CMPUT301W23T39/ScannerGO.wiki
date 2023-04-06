@@ -1,1 +1,1 @@
-[new.pdf](https://github.com/CMPUT301W23T39/ScannerGO/files/11166425/new.pdf)
+![new](https://user-images.githubusercontent.com/114129490/230272817-12754029-a0cf-4d22-a003-5ad6a09166d2.jpg)
